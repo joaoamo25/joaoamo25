@@ -1,5 +1,6 @@
-ativos/
-boneco/public/
+# a voz do João e os efeitos de terceiros ficam fora do repositório público
+ativos/voz/
+ativos/sfx/
 boneco/node_modules/
 boneco/src/dados.json
 boneco/out*.webm

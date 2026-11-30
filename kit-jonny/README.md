@@ -12,6 +12,7 @@ ROTEIRO.md   voz/gera.py      voz/monta.py      boneco/     reel/reel.py    1080
 
 | pasta | o que faz |
 |---|---|
+| `REFERENCIAS.md` | o que dá certo, com os números de cada reel do Jonny |
 | `ROTEIRO.md` | regras de texto, grafias que o clone precisa e o modelo em branco |
 | `voz/gera.py` | gera as tomadas da voz (OmniVoice), uma por seed |
 | `voz/monta.py` | escolhe a melhor tomada por fala (erro de texto), monta a narração e grava `tempos.json` com o tempo de cada palavra |
@@ -23,18 +24,21 @@ ROTEIRO.md   voz/gera.py      voz/monta.py      boneco/     reel/reel.py    1080
 | `reel/still.py` | quadros soltos pra conferir antes do render |
 | `exemplo-poderes/` | configuração real do reel PODERES (roteiro, voz, cenas, terminal) |
 
-## O que NÃO está aqui (de propósito)
+## Imagens e referências
 
-Este repositório é público. Ficam fora do git, dentro de `ativos/`, que está no `.gitignore`:
+- `imagens/`: as 13 peças do boneco (cabeça, bocas, olhos, braços, tronco), `folha_pecas.jpg` e `folha_poses.jpg` (poses tiradas do reel PODERES). As mesmas peças ficam em `boneco/public/joao/`, que é de onde o Remotion lê.
+- `REFERENCIAS.md`: os 17 reels do Jonny com views, retenção e salvos, e o que os 4 maiores têm em comum.
+- `referencias/capas_jonny.jpg` e `referencias/capas/`: a capa de cada um, do maior pro menor.
+- `ativos/fontes/`: Inter Tight, Geist Mono e Instrument Serif (licença OFL).
+
+## O que NÃO está aqui (de propósito)
 
 | arquivo | onde pôr | por quê fica fora |
 |---|---|---|
-| `ref.wav` + `ref.txt` | `ativos/voz/` | é a voz do João: com ela qualquer um clona a voz dele |
-| desenhos do boneco (`cabeca.png`, `boca_*.png`, `braco_*.png`...) | `boneco/public/joao/` | arte própria da marca |
-| efeitos sonoros (`boom1.mp3`, `tap.mp3`, `wh4.mp3`...) | `ativos/sfx/` | licença de cada arquivo é da fonte original |
-| fontes (Inter Tight 600-900, Geist Mono 700, Instrument Serif itálico, em `.woff`) | `ativos/fontes/` | baixe do pacote `@fontsource` (licença OFL) |
+| `ref.wav` + `ref.txt` | `ativos/voz/` | é a voz do João: o repositório é público e com ela qualquer um clona a voz dele |
+| efeitos sonoros (`boom1.mp3`, `tap.mp3`, `wh4.mp3`...) | `ativos/sfx/` | a licença de cada arquivo é da fonte original |
 
-`ref.txt` é o texto exato que se fala no `ref.wav`.
+`ref.txt` é o texto exato falado no `ref.wav`.
 
 ## Requisitos
 
