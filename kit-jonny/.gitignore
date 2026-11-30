@@ -1,0 +1,6 @@
+ativos/
+boneco/public/
+boneco/node_modules/
+boneco/src/dados.json
+boneco/out*.webm
+__pycache__/

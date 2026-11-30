@@ -1,0 +1,36 @@
+{
+ "asc": [
+  [
+   "$ ",
+   "bash app-store-compliance-guard.sh ./calculadora"
+  ],
+  [
+   "",
+   "Plataforma: Android · regras v2.5.3"
+  ],
+  [
+   "!",
+   "ALTO  falta política de privacidade"
+  ],
+  [
+   "",
+   "      publique e coloque o link na Play"
+  ],
+  [
+   "!",
+   "ALTO  backup do Android sem filtro"
+  ],
+  [
+   "",
+   "      AndroidManifest.xml:20"
+  ],
+  [
+   "",
+   "MÉDIO regra dos 12 testadores"
+  ],
+  [
+   "ok",
+   "CLEAR: nenhum risco crítico"
+  ]
+ ]
+}

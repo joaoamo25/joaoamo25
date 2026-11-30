@@ -1,0 +1,266 @@
+{
+ "pausa": [
+  0.2,
+  0.22,
+  0.4,
+  0.2,
+  0.22,
+  0.4,
+  0.2,
+  0.22,
+  0.22,
+  0.4,
+  0.2,
+  0.22,
+  0.4,
+  0.4,
+  0.2,
+  0.22,
+  0.24,
+  0.4,
+  0.0
+ ],
+ "dest": {
+  "0": [
+   "skills",
+   "explodiram",
+   "Claude",
+   "semana!"
+  ],
+  "1": [
+   "24",
+   "horas,",
+   "2.400",
+   "estrelas"
+  ],
+  "2": [
+   "última...",
+   "cara."
+  ],
+  "3": [
+   "Google:",
+   "Stitch",
+   "Skills."
+  ],
+  "4": [
+   "guia",
+   "design"
+  ],
+  "5": [
+   "cor,",
+   "fonte",
+   "botão,"
+  ],
+  "6": [
+   "App",
+   "Store",
+   "Compliance."
+  ],
+  "7": [
+   "Apple",
+   "reprova"
+  ],
+  "8": [
+   "125",
+   "reprovação."
+  ],
+  "9": [
+   "dois",
+   "riscos."
+  ],
+  "10": [
+   "Diagram",
+   "Design."
+  ],
+  "11": [
+   "bonito,",
+   "IA."
+  ],
+  "12": [
+   "robô,"
+  ],
+  "13": [
+   "segue",
+   "IA!"
+  ],
+  "14": [
+   "última:",
+   "Superpowers."
+  ],
+  "15": [
+   "328",
+   "mil",
+   "estrelas"
+  ],
+  "16": [
+   "pergunta,",
+   "planeja",
+   "testa."
+  ],
+  "17": [
+   "planejar",
+   "melhoria"
+  ],
+  "18": [
+   "PODERES,",
+   "4"
+  ]
+ },
+ "queb": {
+  "0": [
+   "explodiram"
+  ],
+  "1": [
+   "horas,"
+  ],
+  "2": [
+   "última..."
+  ],
+  "3": [],
+  "4": [
+   "site"
+  ],
+  "5": [
+   "meu:"
+  ],
+  "6": [],
+  "7": [],
+  "8": [
+   "antes,"
+  ],
+  "9": [
+   "verdade,"
+  ],
+  "10": [],
+  "11": [
+   "diagrama,"
+  ],
+  "12": [],
+  "13": [
+   "segue"
+  ],
+  "14": [
+   "última:"
+  ],
+  "15": [],
+  "16": [
+   "código,"
+  ],
+  "17": [
+   "Aliás,"
+  ],
+  "18": [
+   "PODERES,"
+  ]
+ },
+ "troca": [
+  [
+   "claudio",
+   "claude"
+  ],
+  [
+   "cloud",
+   "claude"
+  ],
+  [
+   "clod",
+   "claude"
+  ],
+  [
+   "i a",
+   "ia"
+  ],
+  [
+   "iá",
+   "ia"
+  ],
+  [
+   "stitch skills",
+   "stitchskills"
+  ],
+  [
+   "app store compliance",
+   "appstorecompliance"
+  ],
+  [
+   "diagram design",
+   "diagramdesign"
+  ],
+  [
+   "super powers",
+   "superpowers"
+  ],
+  [
+   "duas mil e quatrocentas",
+   "2400"
+  ],
+  [
+   "2 400",
+   "2400"
+  ],
+  [
+   "2.400",
+   "2400"
+  ],
+  [
+   "vinte e quatro",
+   "24"
+  ],
+  [
+   "cento e vinte e cinco",
+   "125"
+  ],
+  [
+   "trezentas e vinte e oito",
+   "328"
+  ],
+  [
+   "quatro",
+   "4"
+  ],
+  [
+   "aplicativo",
+   "aplicativo"
+  ]
+ ],
+ "prompt": "Claude, GitHub, Google, Stitch Skills, App Store Compliance, Apple, Diagram Design, Superpowers, skills, IA, PODERES, instalar, explodiram, semana, últimas, aplicativo",
+ "caps": [
+  [
+   0,
+   "pare de rolar",
+   "4 SKILLS · +2.489 HOJE"
+  ],
+  [
+   3,
+   "#01 stitch skills",
+   "+311 HOJE"
+  ],
+  [
+   6,
+   "#02 app store compliance",
+   "+531 HOJE"
+  ],
+  [
+   10,
+   "#03 diagram design",
+   "+731 HOJE"
+  ],
+  [
+   13,
+   "antes da última",
+   "ME SEGUE"
+  ],
+  [
+   14,
+   "#04 superpowers",
+   "+916 HOJE"
+  ],
+  [
+   18,
+   "o pedido",
+   "COMENTA PODERES"
+  ]
+ ],
+ "forca": {},
+ "ritmo": 1.1
+}
