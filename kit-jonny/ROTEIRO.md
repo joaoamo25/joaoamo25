@@ -23,6 +23,8 @@ Nome em inglês escrito do jeito normal o clone lê como português ("GitHub" sa
 | na tela | escreva pra voz | medida |
 |---|---|---|
 | GitHub | **GuitHub** (ou "Guit Hãb") | nota de inglês 0,63 contra 0,12 de "GitHub" puro (`mede_ingles.py`, 30/11) |
+| Data (ex.: Data Brokers) | **Dêira** | nota de inglês 0,57 contra 0,07 de "Dêita" (30/11) |
+| Sprite Stacking / Deslop Please | Spráit Stéquin / Díslop Plíz | 0,84 e 0,57 de inglês na palavra mais forte (30/11) |
 | PODERES (palavra do robô) | **podêres**, em minúscula | em caixa alta saiu "PÔDÉRES", com vogais abertas (`vogal.py`) |
 | skill / skills | squiu / Isquíus | "skills" sai "squires" |
 | Claude | Clód | |
