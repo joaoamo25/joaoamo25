@@ -13,6 +13,7 @@ ROTEIRO.md   voz/gera.py      voz/monta.py      boneco/     reel/reel.py    1080
 | pasta | o que faz |
 |---|---|
 | `REFERENCIAS.md` | o que dá certo, com os números de cada reel do Jonny |
+| `personagem/` | como fazer o seu próprio boneco: base, kit de peças, recorte automático e juntas |
 | `ROTEIRO.md` | regras de texto, grafias que o clone precisa e o modelo em branco |
 | `voz/gera.py` | gera as tomadas da voz (OmniVoice), uma por seed |
 | `voz/monta.py` | escolhe a melhor tomada por fala (erro de texto), monta a narração e grava `tempos.json` com o tempo de cada palavra |
