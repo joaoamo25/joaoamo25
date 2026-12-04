@@ -2,6 +2,14 @@
 
 Regras medidas em reels reais (transcrição palavra por palavra) e aprovadas de ouvido pelo João.
 
+## REGRA FIXA: "IA" se fala Í-Á
+
+Toda fala com "IA" ou "IAs" vai pra voz como **"Í-Á"** e **"Í-Ás"** (acento agudo no A). Escrito "IA", o clone fala "ia" ou "ir" e fica ruim. Pedido do João em 04/12/2026, vale pra todo vídeo do Jonny.
+
+- O `voz/gera.py` já troca sozinho antes de gerar (`ia_acento`), então mesmo um roteiro escrito "IA" sai certo.
+- Na legenda e na tela continua "IA"; a troca é só no texto que vai pro clone.
+- Na conferência, ouça a palavra: se sair "ia" sem o Á aberto, regrave a tomada.
+
 ## Ritmo
 
 O clone perde a entonação em frase comprida e soa lido. Em bloco curto ele soa falado.

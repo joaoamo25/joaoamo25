@@ -5,6 +5,14 @@ description: Clonar a voz do João (ou de qualquer pessoa com gravações própr
 
 # Clonagem de voz — da referência à narração montada
 
+## REGRA FIXA: "IA" se fala Í-Á
+
+Toda fala com "IA" ou "IAs" vai pra voz como **"Í-Á"** e **"Í-Ás"** (acento agudo no A). Escrito "IA", o clone fala "ia" ou "ir" e fica ruim. Pedido do João em 04/12/2026, vale pra todo vídeo do Jonny.
+
+- O `gera.py` (do kit e desta skill) já troca sozinho antes de gerar (`ia_acento`), então mesmo um roteiro escrito "IA" sai certo.
+- Na legenda e na tela continua "IA"; a troca é só no texto que vai pro clone.
+- Na conferência, ouça a palavra: se sair "ia" sem o Á aberto, regrave a tomada.
+
 O clone não melhora com prompt nem com pós-processamento. Ele melhora com **referência certa** e
 **escolha por medida**. Esta skill é o laboratório que provou isso e o caminho de produção que sai dele.
 
