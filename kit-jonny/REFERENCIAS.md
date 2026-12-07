@@ -51,6 +51,55 @@ Esses padrões são correlação em 17 vídeos, não prova. O tema de cada seman
 - **Fecho com palavra-chave curta** pro robô: "Comenta PALAVRA que eu te mando as 4 e como instalar".
 - **Não repetir o mesmo gancho** em menos de uma semana.
 
+## Atualização de 07/12/2026: dezembro, repost e vídeo com o rosto
+
+Números da API em 07/12/2026 (vida inteira de cada post). A taxa de pulo nos 3 primeiros segundos vem dos Insights do Instagram (lida no Muse e no app), não da API.
+
+### Os Jonny de 01/12 a 06/12
+
+| data | gancho (legenda) | views | retenção | salvos | salvos/mil | comentários |
+|---|---|---|---|---|---|---|
+| 01/12 | Essas 4 skills do Claude parecem ilegais (repost do ARSENAL) | 13.432 | 9,3 s | 804 | 60 | 100 |
+| 03/12 | Esses 4 repositórios explodiram no GitHub essa semana (repost do SEMANA) | 10.348 | 9,5 s | 583 | 56 | 65 |
+| 02/12 | Esses 4 repositórios explodiram no GitHub... ilegais (repost do GITHUB) | 2.693 | 8,1 s | 133 | 49 | 35 |
+| 04/12 | ILEGAL B: explodiram no GitHub esse mês e parecem ilegais de tão bons | 2.400 | 8,0 s | 110 | 46 | 15 |
+| 02/12 | JONNY: esse boneco sou eu, e a voz é um clone da minha | 2.004 | 10,1 s | 82 | 41 | 64 |
+| 04/12 | Economize R$ 1.400 por mês (repost do REPO) | 1.946 | 6,6 s | 97 | 50 | 8 |
+| 03/12 | ILEGAL B, 1ª versão (esse mês) | 1.347 | 8,0 s | 44 | 33 | 2 |
+| 03/12 | ILEGAL A: isso era um rabisco de caneta | 104 | 3,2 s | 1 | 10 | 0 |
+
+### O que mudou desde 30/11
+
+1. **Repost rende menos, e cai mais quanto mais forte foi o original.** ARSENAL 41,6 mil → 13,4 mil; SEMANA 25,9 mil → 10,3 mil; GITHUB 45,9 mil → 2,7 mil; REPO 57,9 mil → 1,9 mil. Os dois que mais renderam foram repostados com 13 e 14 dias de intervalo.
+2. **Mesmo formato várias vezes no mesmo dia derruba.** Em 25/11 foram 4 posts do mesmo formato e um teve 0 views. Em 03/12 o ILEGAL A, terceiro post do dia, teve 104. Regra: um post forte por dia.
+3. **62% pulam a lista do Jonny nos 3 primeiros segundos** (mediana de 16 posts, 19/11 a 04/12). Quem fica, salva: a lista segue com 40 a 66 salvos/mil. A perda está na abertura, não no meio.
+4. **Lista com Jonny converte mais view em seguidor que vídeo com rosto:** mediana de 2,4 seguidores a cada mil views, contra 0,9 a 1,4 no rosto.
+5. **96% das views vêm de quem não segue a conta.**
+
+### Vídeo com o rosto (referência pra abertura)
+
+| data | vídeo | views | retenção | pulo nos 3 s | salvos | comentários |
+|---|---|---|---|---|---|---|
+| 20/11 | O GTA ajudou a resolver um dos maiores problemas da IA | 112.733 | 36,0 s | 21% | 770 | 24 |
+| 26/11 | O MCP morreu? | 3.633 | 17,2 s | 50% | 112 | 0 |
+| 30/11 | Pesquisadores usaram o GTA 5 pra ensinar carro autônomo | 2.399 | 26,8 s | 27% | 8 | 0 |
+| 03/12 | Harness²: trocar por uma IA mais cara ou melhorar a mesma? | 1.532 | 9,0 s | n/d | 33 | 5 |
+| 05/12 | Esse Doom não tem uma linha de código do jogo | 1.482 | 16,1 s | 41% | 5 | 0 |
+| 24/11 | Você trabalhou de graça pro Google (CAPTCHA) | 1.469 | 17,4 s | 42% | 7 | 0 |
+| 06/12 | Semana 17: o dono não usava o sistema (IAzinha) | 1.353 | 12,8 s | n/d | 11 | 6 |
+
+- **O rosto segura mais no começo** (21% a 50% de pulo, contra 62% da lista). A lista segura mais pelo meio e é salva 5 a 10x mais.
+- **Sem palavra-chave, o vídeo com rosto fica em zero comentário** (GTA 5, MCP, CAPTCHA, Doom). O Doom travou em 1,4 mil com 2h30 de postado.
+- **No Doom, a retenção caiu de ~65% para ~35% entre 0:04 e 0:08**, quando o vídeo saiu do gancho pra contar contexto (1993, calculadora). Depois do gancho, ir direto ao "como".
+- **O semanal pessoal feito com dados rendeu mais que o anterior:** Semana 17 (problema real do JáLavô + lição) teve 1.353 views e 12,8 s, contra 579 views e 10,6 s da Semana 16.
+
+### Receita atualizada
+
+- Lista do Jonny: abrir com 1 a 2 s de rosto ou de quebra de padrão com contraste antes dos cartões, pra atacar os 62% de pulo.
+- Todo vídeo leva palavra-chave, inclusive o com rosto.
+- Um post forte por dia. Repost só com gancho novo e pelo menos 2 semanas depois.
+- Tema que mais rende: economizar (trocar assinatura paga por grátis) e "explodiu no GitHub".
+
 ## Como atualizar esta tabela
 
 Rode `python referencias/numeros.py`, que precisa de `IG_ACCESS_TOKEN` no ambiente e nunca deve ir pro código. Ele grava `posts.json` e imprime views, alcance, salvos, compartilhamentos e retenção de cada post.
